@@ -1,0 +1,55 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UADE - Pratinjau</title>
+<style>
+:root{--bg:#fff;--fg:#1d2330;--mut:#5b6475;--bd:#d6dbe4;--bad:#b3261e;--good:#1b7a3d;--code:#f3f5f9}
+@media(prefers-color-scheme:dark){:root{--bg:#14171d;--fg:#e6e9ef;--mut:#9aa3b2;--bd:#2c3240;--bad:#ff8a80;--good:#6fd39a;--code:#1d222c}}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);max-width:60rem;margin:0 auto;padding:1rem}
+textarea{width:100%;box-sizing:border-box;min-height:12rem;font:13px/1.4 ui-monospace,monospace;background:var(--code);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:.5rem}
+button{padding:.5rem 1rem;font-size:1rem;border-radius:6px;border:1px solid var(--bd);background:var(--fg);color:var(--bg);cursor:pointer}
+pre{background:var(--code);padding:.75rem;border-radius:6px;overflow:auto;font-size:12px}
+.bad{color:var(--bad)}.good{color:var(--good)}.mut{color:var(--mut)} h2{font-size:1.05rem;margin:1.2rem 0 .4rem}
+</style></head><body>
+<h1>Pratinjau UADE</h1>
+<p class="mut">Hanya membaca dan memeriksa. Tidak ada yang disimpan, di GitHub maupun di browser.</p>
+<h2>Array JSON materi</h2><textarea id="isi" spellcheck="false" placeholder='[["judul","Contoh"],["paragraf","Isi"]]'></textarea>
+<p>Id materi (untuk alamat tujuan): <input id="idm" value="pratinjau" size="22"></p>
+<h2>istilah.json (opsional)</h2><textarea id="ist" spellcheck="false" style="min-height:5rem" placeholder='[["segitiga","pratinjau#A1"]]'></textarea>
+<p><button id="go">Periksa</button></p>
+<div id="hasil"></div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="app/registry.js"></script>
+<script src="app/validator.js"></script>
+<script src="blocks/judul.js"></script><script src="blocks/subjudul.js"></script><script src="blocks/paragraf.js"></script>
+<script src="blocks/daftar.js"></script><script src="blocks/tabel.js"></script><script src="blocks/gambar.js"></script>
+<script src="blocks/video.js"></script><script src="blocks/rumus.js"></script><script src="blocks/kutipan.js"></script>
+<script src="blocks/catatan.js"></script><script src="blocks/tautan.js"></script><script src="blocks/pemisah.js"></script>
+<script src="blocks/slide-baru.js"></script><script src="app/document-model.js"></script><script src="app/markdown-inline.js"></script><script src="app/refs.js"></script><script src="app/rumus-render.js"></script>
+<script>
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e;}
+document.getElementById('go').onclick=function(){
+  var out=document.getElementById('hasil');out.textContent='';
+  var txt=document.getElementById('isi').value.trim();
+  if(txt){
+    var p=UADE.parseJson(txt);
+    if(!p.ok){out.appendChild(el('p','bad',p.error));}
+    else{
+      var r=UADE.buildModel(p.value,{idMateri:document.getElementById('idm').value.trim()||'pratinjau'});
+      var galat=r.errors.concat(UADE.Rumus.cekModel(r.model)).sort(function(a,b){return a.i-b.i;});
+      out.appendChild(el('h2',null,'Hasil validasi materi'));
+      out.appendChild(el('p',galat.length?'bad':'good',galat.length?galat.length+' galat:':'Valid: tidak ada galat.'));
+      var ul=el('ul');galat.forEach(function(e){ul.appendChild(el('li','bad',e.pesan));});out.appendChild(ul);
+      r.model.peringatan.forEach(function(w){out.appendChild(el('p','mut','Peringatan: '+w));});
+      out.appendChild(el('h2',null,'Document Model'));out.appendChild(el('pre',null,JSON.stringify(r.model,null,2)));
+    }
+  }
+  var it=document.getElementById('ist').value.trim();
+  if(it){
+    var q=UADE.parseJson(it);out.appendChild(el('h2',null,'Hasil validasi istilah.json'));
+    if(!q.ok)out.appendChild(el('p','bad',q.error));
+    else{var v=UADE.validateIstilah(q.value);out.appendChild(el('p',v.errors.length?'bad':'good',v.errors.length?v.errors.length+' galat:':'Valid: tidak ada galat.'));
+      var u2=el('ul');v.errors.forEach(function(e){u2.appendChild(el('li','bad',e.pesan));});out.appendChild(u2);
+      out.appendChild(el('pre',null,JSON.stringify(v.normalized,null,2)));}
+  }
+  if(!txt&&!it)out.appendChild(el('p','mut','Tempel Array JSON terlebih dahulu.'));
+};
+</script></body></html>
