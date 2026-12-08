@@ -1,0 +1,322 @@
+[
+  [
+    "judul",
+    "Silsilah Keluarga Guru Jege — FILE LAMA"
+  ],
+  [
+    "paragraf",
+    "CATATAN — FILE LAMA: Ini file lama di UADE. Jangan tambah lagi di sini. UADE sekarang hanya 4 tampilan: Dokumen, Tabel, Slide, PDF. UADE = Universal Array Data Engineering. Silsilah dibuat aplikasi lain yang terpisah, bukan di UADE. Struktur UADE yang benar: BUKU -> Bab -> Sub Bab."
+  ],
+  [
+    "paragraf",
+    "Isi asli di bawah ini disimpan apa adanya supaya tidak hilang."
+  ],
+  [
+    "slide-baru",
+    "Generasi 1 — Guru Jege"
+  ],
+  [
+    "subjudul",
+    "Generasi 1 — Guru Jege",
+    {
+      "slide": false
+    }
+  ],
+  [
+    "paragraf",
+    "Silsilah ini dimulai dari Guru Jege sebagai generasi pertama. Dari beliau lahir 3 anak, lalu berlanjut sampai generasi ke-5."
+  ],
+  [
+    "paragraf",
+    "Guru Jege adalah kakek dan awal dari silsilah ini."
+  ],
+  [
+    "tabel",
+    {
+      "kolom": [
+        "Nama",
+        "Peran"
+      ],
+      "baris": [
+        [
+          "Guru Jege",
+          "Kakek, generasi 1"
+        ]
+      ]
+    }
+  ],
+  [
+    "slide-baru",
+    "Generasi 2 — Anak Guru Jege"
+  ],
+  [
+    "subjudul",
+    "Generasi 2 — Anak Guru Jege",
+    {
+      "slide": false
+    }
+  ],
+  [
+    "paragraf",
+    "Guru Jege punya 3 anak: Idris, Koraden, dan Museker."
+  ],
+  [
+    "tabel",
+    {
+      "kolom": [
+        "Nama",
+        "Orang Tua"
+      ],
+      "baris": [
+        [
+          "Idris",
+          "Guru Jege"
+        ],
+        [
+          "Koraden",
+          "Guru Jege"
+        ],
+        [
+          "Museker",
+          "Guru Jege"
+        ]
+      ]
+    }
+  ],
+  [
+    "slide-baru",
+    "Anak Idris"
+  ],
+  [
+    "subjudul",
+    "Anak Idris",
+    {
+      "slide": false
+    }
+  ],
+  [
+    "paragraf",
+    "Idris punya 3 anak: Ponggung, Charles, dan Eisen."
+  ],
+  [
+    "tabel",
+    {
+      "kolom": [
+        "Nama",
+        "Orang Tua"
+      ],
+      "baris": [
+        [
+          "Ponggung",
+          "Idris"
+        ],
+        [
+          "Charles",
+          "Idris"
+        ],
+        [
+          "Eisen",
+          "Idris"
+        ]
+      ]
+    }
+  ],
+  [
+    "slide-baru",
+    "Anak Koraden"
+  ],
+  [
+    "subjudul",
+    "Anak Koraden",
+    {
+      "slide": false
+    }
+  ],
+  [
+    "paragraf",
+    "Koraden punya 2 anak: Pricen dan Liberti."
+  ],
+  [
+    "tabel",
+    {
+      "kolom": [
+        "Nama",
+        "Orang Tua"
+      ],
+      "baris": [
+        [
+          "Pricen",
+          "Koraden"
+        ],
+        [
+          "Liberti",
+          "Koraden"
+        ]
+      ]
+    }
+  ],
+  [
+    "slide-baru",
+    "Anak Museker"
+  ],
+  [
+    "subjudul",
+    "Anak Museker",
+    {
+      "slide": false
+    }
+  ],
+  [
+    "paragraf",
+    "Museker punya 2 anak: Mangasi dan Rudolf."
+  ],
+  [
+    "tabel",
+    {
+      "kolom": [
+        "Nama",
+        "Orang Tua"
+      ],
+      "baris": [
+        [
+          "Mangasi",
+          "Museker"
+        ],
+        [
+          "Rudolf",
+          "Museker"
+        ]
+      ]
+    }
+  ],
+  [
+    "slide-baru",
+    "Anak Ponggung"
+  ],
+  [
+    "subjudul",
+    "Anak Ponggung",
+    {
+      "slide": false
+    }
+  ],
+  [
+    "paragraf",
+    "Ponggung adalah anak Idris. Ponggung punya 5 anak: Victor, Petrus, Tamba, Rudi, dan Eve."
+  ],
+  [
+    "tabel",
+    {
+      "kolom": [
+        "Nama",
+        "Orang Tua"
+      ],
+      "baris": [
+        [
+          "Victor",
+          "Ponggung"
+        ],
+        [
+          "Petrus",
+          "Ponggung"
+        ],
+        [
+          "Tamba",
+          "Ponggung"
+        ],
+        [
+          "Rudi",
+          "Ponggung"
+        ],
+        [
+          "Eve",
+          "Ponggung"
+        ]
+      ]
+    }
+  ],
+  [
+    "slide-baru",
+    "Anak Victor"
+  ],
+  [
+    "subjudul",
+    "Anak Victor",
+    {
+      "slide": false
+    }
+  ],
+  [
+    "paragraf",
+    "Victor adalah anak Ponggung. Victor punya 3 anak: Andre, Calvin, dan Maria."
+  ],
+  [
+    "tabel",
+    {
+      "kolom": [
+        "Nama",
+        "Orang Tua"
+      ],
+      "baris": [
+        [
+          "Andre",
+          "Victor"
+        ],
+        [
+          "Calvin",
+          "Victor"
+        ],
+        [
+          "Maria",
+          "Victor"
+        ]
+      ]
+    }
+  ],
+  [
+    "slide-baru",
+    "Ringkasan"
+  ],
+  [
+    "subjudul",
+    "Ringkasan",
+    {
+      "slide": false
+    }
+  ],
+  [
+    "paragraf",
+    "Total: Guru Jege (1) + anak Guru Jege (3) + cucu Guru Jege (7) + anak Ponggung (5) + anak Victor (3)."
+  ],
+  [
+    "tabel",
+    {
+      "kolom": [
+        "Generasi",
+        "Isi"
+      ],
+      "baris": [
+        [
+          "1",
+          "Guru Jege"
+        ],
+        [
+          "2",
+          "Idris, Koraden, Museker"
+        ],
+        [
+          "3",
+          "Ponggung, Charles, Eisen, Pricen, Liberti, Mangasi, Rudolf"
+        ],
+        [
+          "4",
+          "Victor, Petrus, Tamba, Rudi, Eve"
+        ],
+        [
+          "5",
+          "Andre, Calvin, Maria"
+        ]
+      ]
+    }
+  ]
+]

@@ -1,0 +1,10 @@
+[
+  ["judul", "Geometri Dasar"],
+  ["paragraf", "Geometri mempelajari bangun datar, misalnya segitiga dan persegi panjang. Persamaan kuadrat muncul pada geometri analitik; lihat [bentuk umumnya](uade:matematika-001#bentuk-umum)."],
+  ["subjudul", "Segitiga"],
+  ["paragraf", "Segitiga adalah bangun datar dengan tiga sisi.", {"id": "segitiga"}],
+  ["paragraf", "Jumlah sudut segitiga selalu 180 derajat. Segitiganya dapat dibedakan menurut panjang sisi."],
+  ["subjudul", "Persegi Panjang"],
+  ["paragraf", "Persegi panjang memiliki empat sisi dan empat sudut siku-siku.", {"id": "persegi-panjang"}],
+  ["paragraf", "Berbeda dengan segitiga, persegi-panjang memiliki dua pasang sisi sejajar."]
+]

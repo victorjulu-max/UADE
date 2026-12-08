@@ -1,0 +1,41 @@
+/* print.css - hanya dipakai saat cetak / Simpan sebagai PDF (Bab 6.8). Dimuat dengan media="print". */
+@page { size: A4; margin: 18mm 16mm; }
+html, body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+/* hanya isi yang tercetak: navigasi, tab, tombol, pesan status */
+.atas, .kepala-materi, .huruf, .pemberitahuan, .salin-wadah, .rumus-alat, .salin-latex, .status, .kode-tag, .video-buka, .video-ikon, .peringatan, .url-salin, .muat { display: none !important; }
+main, #app { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+a { color: inherit; text-decoration: none; }
+.dokumen, .isi-slide { overflow: visible !important; }
+
+/* pemisahan halaman */
+h1, h2, h3, .subjudul { break-after: avoid; page-break-after: avoid; }
+.blok { break-inside: auto; }
+.tabel-wrap, table, figure, .gambar, .video, .rumus-blok, blockquote, .catatan, .kartu-kepala { break-inside: avoid; page-break-inside: avoid; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+thead { display: table-header-group; }
+.kartu { break-inside: avoid-page; border: 1px solid #999 !important; margin: 0 0 8mm; }
+
+/* tabel dan gambar tidak terpotong */
+.tabel-wrap { overflow: visible !important; max-width: 100% !important; }
+table { max-width: 100%; table-layout: auto; overflow-wrap: anywhere; }
+th, td { overflow-wrap: anywhere; }
+.gambar { max-width: 100% !important; }
+.gambar img { max-width: 100% !important; max-height: 220mm; width: auto; height: auto; object-fit: contain; }
+
+/* rumus: tidak terpotong di tepi kanan; boleh pindah baris di operator */
+.math-blok, .math-inline, p, .dokumen p { overflow: visible !important; max-width: 100%; }
+.katex-display { overflow: visible !important; margin: .4em 0; }
+.katex-display > .katex { white-space: normal !important; max-width: 100%; }
+.katex-display > .katex > .katex-html { display: block; text-align: center; }
+.katex { white-space: normal; overflow-wrap: normal; }
+/* pengaman untuk browser lain: pecahan, akar, dan pangkat tidak boleh terbelah antarbaris */
+.katex .mfrac, .katex .sqrt, .katex .msupsub, .katex .accent { white-space: nowrap; }
+.math-gagal, pre { white-space: pre-wrap !important; overflow-wrap: anywhere; }
+
+/* video: iframe tidak tercetak; gambar mini + judul + tautan youtu.be tercetak */
+.video { max-width: 100% !important; }
+.video iframe { display: none !important; }
+.video-layar { background: none !important; border: 1px solid #999; aspect-ratio: 16 / 9; max-height: 80mm; }
+.video-layar .video-gambar { display: block !important; }
+.video-info { color: #000 !important; font-size: 10pt; }
+.video-info .tautan-luar::after { content: ""; }

@@ -1,0 +1,26 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UADE - Uji Tahap 1 sampai 7</title>
+<style>body{font-family:system-ui,sans-serif;max-width:60rem;margin:0 auto;padding:1rem}.ok{color:#1b7a3d}.no{color:#b3261e}pre{white-space:pre-wrap;font-size:12px}</style></head><body>
+<h1>Uji Tahap 1 sampai 7</h1><p id="ringkas"></p><ul id="daftar"></ul>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../app/registry.js"></script>
+<script src="../app/validator.js"></script>
+<script src="../blocks/judul.js"></script><script src="../blocks/subjudul.js"></script><script src="../blocks/paragraf.js"></script>
+<script src="../blocks/daftar.js"></script><script src="../blocks/tabel.js"></script><script src="../blocks/gambar.js"></script>
+<script src="../blocks/video.js"></script><script src="../blocks/rumus.js"></script><script src="../blocks/kutipan.js"></script>
+<script src="../blocks/catatan.js"></script><script src="../blocks/tautan.js"></script><script src="../blocks/pemisah.js"></script>
+<script src="../blocks/slide-baru.js"></script><script src="../app/document-model.js"></script>
+<script src="../app/config.js"></script><script src="../app/dom.js"></script><script src="../app/huruf.js"></script><script src="../app/rumus-render.js"></script><script src="../app/salin.js"></script><script src="../app/clipboard.js"></script><script src="../app/markdown-inline.js"></script><script src="../app/autolink.js"></script><script src="../app/refs.js"></script><script src="../app/reader.js"></script><script src="../app/router.js"></script><script src="../views/dokumen-view.js"></script><script src="../views/isi-slide-view.js"></script>
+<script src="sample-data.js"></script><script src="expected-model.js"></script><script src="cases.js"></script><script src="cases2.js"></script><script src="cases3.js"></script><script src="cases4.js"></script><script src="contoh.js"></script><script src="cases5.js"></script><script src="cases6.js"></script><script src="cases7.js"></script>
+<script>
+var hasil=[];
+function t(nama,fn){try{fn();hasil.push([nama,true,'']);}catch(e){hasil.push([nama,false,e.message]);}}
+function eq(a,b,m){var x=JSON.stringify(a),y=JSON.stringify(b);if(x!==y)throw new Error((m||'tidak sama')+'\n dapat : '+x+'\n harap : '+y);}
+function ok(c,m){if(!c)throw new Error(m||'kondisi salah');}
+UADE_TESTS(t,eq,ok);UADE_TESTS2(t,eq,ok);UADE_TESTS3(t,eq,ok);UADE_TESTS4(t,eq,ok);UADE_TESTS5(t,eq,ok);UADE_TESTS5B(t,eq,ok);UADE_TESTS6(t,eq,ok);UADE_TESTS7(t,eq,ok);
+var g=hasil.filter(function(h){return h[1];}).length;
+document.getElementById('ringkas').textContent=g+' dari '+hasil.length+' uji lulus.';
+hasil.forEach(function(h){var li=document.createElement('li');li.className=h[1]?'ok':'no';li.textContent=(h[1]?'LULUS: ':'GAGAL: ')+h[0];
+ if(!h[1]){var p=document.createElement('pre');p.textContent=h[2];li.appendChild(p);}document.getElementById('daftar').appendChild(li);});
+</script></body></html>

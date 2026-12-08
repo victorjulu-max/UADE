@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "dokumen": [
+    {
+      "id": "matematika-001",
+      "judul": "Persamaan Kuadrat",
+      "kategori": "Matematika",
+      "tag": [
+        "aljabar",
+        "dasar"
+      ],
+      "file": "data/matematika-001.json",
+      "versiSkema": "1.0",
+      "rev": 2
+    },
+    {
+      "id": "geometri-001",
+      "judul": "Geometri Dasar",
+      "kategori": "Matematika",
+      "tag": [
+        "geometri",
+        "dasar"
+      ],
+      "file": "data/geometri-001.json",
+      "versiSkema": "1.0",
+      "rev": 1
+    },
+    {
+      "id": "silsilah-001",
+      "judul": "Silsilah Keluarga Guru Jege",
+      "kategori": "Keluarga",
+      "tag": [
+        "keluarga",
+        "silsilah"
+      ],
+      "file": "data/silsilah-001.json",
+      "versiSkema": "1.0",
+      "rev": 1
+    }
+  ],
+  "istilah": {
+    "file": "data/istilah.json",
+    "versiSkema": "1.0",
+    "rev": 1
+  }
+}

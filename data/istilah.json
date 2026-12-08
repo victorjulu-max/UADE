@@ -1,0 +1,6 @@
+[
+  ["koefisien", "matematika-001#B2"],
+  ["persamaan kuadrat", "matematika-001#bentuk-umum", {"alias": ["persamaan-kuadrat"]}],
+  ["segitiga", "geometri-001#segitiga"],
+  ["persegi panjang", "geometri-001#persegi-panjang", {"alias": ["persegi-panjang"]}]
+]

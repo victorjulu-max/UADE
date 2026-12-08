@@ -1,0 +1,15 @@
+[
+  ["judul", "Persamaan Kuadrat"],
+  ["paragraf", "Bentuk **persamaan kuadrat** adalah $ax^2 + bx + c = 0$."],
+  ["slide-baru", "Pengertian"],
+  ["subjudul", "Pengertian", {"slide": false}],
+  ["paragraf", "Persamaan dengan pangkat tertinggi dua."],
+  ["daftar", ["Pangkat tertinggi dua", "Koefisien *a* tidak nol"]],
+  ["slide-baru", "Bentuk Umum"],
+  ["subjudul", "Bentuk Umum", {"slide": false}],
+  ["rumus", {"latex": "ax^2 + bx + c = 0", "keterangan": "a tidak sama dengan nol"}, {"id": "bentuk-umum"}],
+  ["tabel", {"kolom": ["Simbol", "Arti"], "baris": [["a", "Koefisien kuadrat"], ["b", "Koefisien linear"]]}],
+  ["gambar", {"src": "assets/images/parabola.png", "alt": "Grafik parabola a lebih dari nol membuka ke atas dan a kurang dari nol membuka ke bawah", "caption": "Arah buka parabola ditentukan tanda a"}],
+  ["video", {"youtubeId": "NinyAky-5VU", "judul": "PAHAM PERSAMAAN KUADRAT DALAM 8 MENIT !"}],
+  ["catatan", "Hanya tampil di dokumen", {"slide": false}]
+]
